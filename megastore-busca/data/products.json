@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Notebook Gamer",
+    "category": "Eletronicos",
+    "brand": "Dell",
+    "tags": ["gamer"]
+  },
+  {
+    "id": 2,
+    "name": "Mouse Gamer",
+    "category": "Perifericos",
+    "brand": "Logitech",
+    "tags": ["rgb"]
+  },
+  {
+  "id": 3,
+  "name": "Headset Gamer",
+  "category": "Audio",
+  "brand": "HyperX",
+  "tags": ["7.1"]
+},
+{
+  "id": 4,
+  "name": "Teclado Mecanico",
+  "category": "Perifericos",
+  "brand": "Redragon",
+  "tags": ["rgb"]
+}
+]

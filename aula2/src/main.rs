@@ -1,0 +1,28 @@
+fn main() {
+    println!("Hello, world!");
+}
+
+mod tests { 
+    
+    use super::*;
+
+    #[test]
+    fn test_push_and_get() {
+        // "let" é usado para declarar uma variável.
+        // "mut" indica que a variável é mutável, ou seja, seu valor pode ser alterado depois de definida.
+        // "MyVec::new()" chama a função associada "new" da estrutura MyVec para criar uma nova instancia do vetor.
+    
+        let mut vec = MyVec::new();
+
+        // Adiciona dois elementos.
+        vec.push(10);
+        vec.push(20);
+
+        // Verifica se os elementos foram inseridos corretamente.
+        assert_eq!(vec.get(0), Some(&10));
+        assert_eq!(vec.get(0), Some(&20));
+
+        // Um indice que não existe deve retornar None
+        assert_eq!(vec.get(2), None);
+    }
+}
